@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Scratch Page</title>
+
+  <!-- Link to your custom stylesheet -->
+  <link rel="stylesheet" href="css/scratch.css">
+</head>
+<body>
+
+  <!-- On-page anchor at the top -->
+  <a id="top"></a>
+
+  <!-- Simple navigation back to professional pages -->
+  <nav class="top-nav">
+    <a href="index.html">Home</a>
+    <a href="resume.html">Résumé</a>
+    <a href="#bottom">Go to Bottom</a>
+  </nav>
+
+  <h1>Traveling</h1>
+  <p class="quote">
+    "The world is a book and those who do not travel read only one page."
+    – St. Augustine
+  </p>
+
+  <!-- SECTION 1: Intro (div #1) -->
+  <div class="section section-intro">
+    <h2>Why I Love to Travel</h2>
+    <p>
+      Traveling opens a person's eyes to the world. There is so much to see.
+      Traveling is one of the best forms of education you can get. When we travel,
+      we have the opportunity to see other cultures firsthand, meet new people,
+      and experience places we might have only read about.
+    </p>
+  </div>
+
+  <!-- SECTION 2: Lists (div #2) -->
+  <div class="section section-lists">
+    <h2>Places I Have Visited</h2>
+
+    <!-- Ordered list with an unordered list inside -->
+    <ol>
+      <li>Countries I Have Visited
+        <ul>
+          <li>Austria</li>
+          <li>Belgium</li>
+          <li>Czechia</li>
+          <li>France</li>
+          <li>Germany</li>
+          <li>Italy</li>
+          <li>Liechtenstein</li>
+          <li>Netherlands</li>
+          <li>Poland</li>
+          <li>Spain</li>
+          <li>Switzerland</li>
+          <li>United Kingdom</li>
+          <li>Canada</li>
+          <li>Mexico</li>
+          <li>United States</li>
+        </ul>
+      </li>
+      <li>U.S. States I Have Visited
+        <ul>
+          <li>Arizona</li>
+          <li>California</li>
+          <li>Colorado</li>
+          <li>Delaware</li>
+          <li>Florida</li>
+          <li>Georgia</li>
+          <li>Hawaii</li>
+          <li>Idaho</li>
+          <li>Illinois</li>
+          <li>Iowa</li>
+          <li>Maryland</li>
+          <li>Montana</li>
+          <li>Nevada</li>
+          <li>New Jersey</li>
+          <li>New York</li>
+          <li>Pennsylvania</li>
+          <li>South Carolina</li>
+          <li>Texas</li>
+          <li>Utah</li>
+          <li>Virginia</li>
+          <li>Washington</li>
+          <li>Wyoming</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+
+  <!-- SECTION 3: Image and YouTube (div #3) -->
+  <div class="section section-media">
+    <h2>Picture & Video</h2>
+
+    <!-- Image not from Bootstrap theme -->
+    <img src="img/castle.jpg" alt="Castle in Europe" width="300">
+    <p class="photo-caption">This is a photo I took of the Neuschwanstein Castle in Germany!</p>
+
+
+    <h3>Short Video About my Favorite City in the World: London</h3>
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/5stk3l3JWh8"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- SECTION 4: Tableau -->
+  <div class="section section-tableau">
+    <h2>Interactive Tableau Graph about the World's Dependency on the Travel Industry</h2>
+
+    <div class='tableauPlaceholder' id='viz1765406849187' style='position: relative'>
+      <noscript>
+        <a href='#'>
+          <img alt=' '
+               src='https://public.tableau.com/static/images/Th/TheWorldsDependencyontheTravelIndustry/TheWorldsDependencyontheTravelIndustry/1_rss.png'
+               style='border: none' />
+        </a>
+      </noscript>
+
+      <object class='tableauViz' style='display:none;'>
+        <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+        <param name='embed_code_version' value='3' />
+        <param name='site_root' value='' />
+        <param name='name' value='TheWorldsDependencyontheTravelIndustry/TheWorldsDependencyontheTravelIndustry' />
+        <param name='tabs' value='no' />
+        <param name='toolbar' value='yes' />
+        <param name='static_image'
+               value='https://public.tableau.com/static/images/Th/TheWorldsDependencyontheTravelIndustry/TheWorldsDependencyontheTravelIndustry/1.png' />
+        <param name='animate_transition' value='yes' />
+        <param name='display_static_image' value='yes' />
+        <param name='display_spinner' value='yes' />
+        <param name='display_overlay' value='yes' />
+        <param name='display_count' value='yes' />
+        <param name='language' value='en-US' />
+      </object>
+    </div>
+
+    <script type='text/javascript'>
+      var divElement = document.getElementById('viz1765406849187');
+      var vizElement = divElement.getElementsByTagName('object')[0];
+      // Make Tableau resize responsively inside the pink box
+      vizElement.style.width = '100%';
+      vizElement.style.height = (divElement.offsetWidth * 0.65) + 'px';   
+      var scriptElement = document.createElement('script');
+      scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+      vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+  </div>
+
+  <!-- SECTION 5: Link to web app -->
+  <div class="section section-app-link">
+    <h2>Try My Fun Number Guessing Game</h2>
+    <p><a href="app.html">Click here to play my number guessing game.</a></p>
+  </div>
+
+  <!-- On-page anchor at the bottom -->
+  <a id="bottom"></a>
+  <p class="back-to-top"><a href="#top">Back to Top</a></p>
+
+</body>
+</html>

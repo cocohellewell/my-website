@@ -1,0 +1,104 @@
+/* Whole page styling */
+body {
+  background: linear-gradient(135deg, #ffe9f4, #ffeef8);  /* soft pink gradient */
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Simple top navigation */
+.top-nav {
+  background: linear-gradient(90deg, #ff9ac9, #ffb3e6);
+  padding: 10px 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  display: flex;
+  justify-content: flex-end; /* moves links to the right */
+  gap: 15px;                 /* spacing between links */
+}
+
+.top-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.top-nav a:hover {
+  text-decoration: underline;
+}
+
+
+.top-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main heading and quote */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.quote {
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* Generic section box (applies to all .section divs) */
+.section {
+  padding: 20px;
+  margin: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  background-color: #ffffff;
+}
+
+/* Different pink shades for each section */
+.section-intro {
+  background-color: #ffe1f2;   /* light pink */
+  border: 2px solid #ffb3d9;
+}
+
+.section-lists {
+  background-color: #ffd6ec;   /* slightly deeper pink */
+  border: 2px solid #ff9ac9;
+}
+
+.section-media {
+  background-color: #ffeaf6;   /* very soft pink */
+  border: 2px solid #ffcce6;
+}
+
+.section-tableau {
+  background-color: #ffe0f0;   /* muted pink */
+  border: 2px solid #ffb3e6;
+}
+
+.section-app-link {
+  background-color: #ffd2e8;   /* another pink tone */
+  border: 2px solid #b53973;
+}
+
+/* Make the image responsive and styled */
+.section-media img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Back to top link styling */
+.back-to-top {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.back-to-top a {
+  color: #de17bc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-to-top a:hover {
+  text-decoration: underline;
+}

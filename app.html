@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎲 Cute Number Guessing Game</title>
+
+  <!-- All styles stay on this page -->
+  <style>
+    body {
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      background: linear-gradient(135deg, #ffeef8, #e0f3ff);
+      text-align: center;
+      padding: 40px;
+      margin: 0;
+    }
+
+    #game-box {
+      margin: 0 auto;
+      max-width: 420px;
+      border-radius: 20px;
+      padding: 25px;
+      background-color: #ffffff;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      border: 2px solid #ffcce6;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+
+    p {
+      margin-bottom: 10px;
+    }
+
+    .small-text {
+      font-size: 0.9rem;
+      color: #777;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    input[type="number"] {
+      padding: 8px;
+      width: 90px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      text-align: center;
+    }
+
+    button {
+      padding: 8px 14px;
+      margin: 8px 4px;
+      cursor: pointer;
+      border-radius: 999px;
+      border: none;
+      font-size: 0.95rem;
+      font-weight: bold;
+      background-color: #ff9ac9;
+      color: white;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+      transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #ff7fb9;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+    }
+
+    button:active {
+      transform: translateY(1px);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    }
+
+    #message {
+      margin-top: 15px;
+      font-weight: bold;
+      min-height: 24px;
+    }
+
+    #message.too-low {
+      color: #0077cc;
+    }
+
+    #message.too-high {
+      color: #ff4d4d;
+    }
+
+    #message.correct {
+      color: #28a745;
+    }
+
+    a {
+      display: block;
+      margin-top: 25px;
+      color: #0056b3;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="game-box">
+    <h1>🎯 Guess the Number!</h1>
+    <p>I'm thinking of a number between <strong>1 and 20</strong> 💭</p>
+    <p class="small-text">Type a number and click <strong>Guess!</strong></p>
+
+    <input id="guessInput" type="number" min="1" max="20">
+    <button id="guessButton">Guess!</button>
+    <button id="resetButton">New Game 🔁</button>
+
+    <p id="message"></p>
+  </div>
+
+  <a href="scratch.html">⬅ Back to Scratch Page</a>
+
+  <!-- All JavaScript stays on this page -->
+  <script>
+    let secretNumber;
+    let attempts;
+
+    function startGame() {
+      secretNumber = Math.floor(Math.random() * 20) + 1; // 1–20
+      attempts = 0;
+      const msg = document.getElementById('message');
+      msg.textContent = '';
+      msg.className = '';
+      document.getElementById('guessInput').value = '';
+    }
+
+    document.getElementById('guessButton').addEventListener('click', function () {
+      const msg = document.getElementById('message');
+      const guess = Number(document.getElementById('guessInput').value);
+      attempts++;
+
+      // Reset message styles each time
+      msg.className = '';
+
+      if (!guess) {
+        msg.textContent = 'Please enter a number 😅';
+        return;
+      }
+
+      if (guess < 1 || guess > 20) {
+        msg.textContent = 'Stay between 1 and 20, friend 💗';
+        return;
+      }
+
+      if (guess < secretNumber) {
+        msg.textContent = 'Too small! Try a bigger number ⬆️';
+        msg.classList.add('too-low');
+      } else if (guess > secretNumber) {
+        msg.textContent = 'Too big! Try a smaller number ⬇️';
+        msg.classList.add('too-high');
+      } else {
+        msg.textContent = 'Yay! You got it in ' + attempts + ' tries 🎉';
+        msg.classList.add('correct');
+      }
+    });
+
+    document.getElementById('resetButton').addEventListener('click', startGame);
+
+    // Start the first game right away
+    startGame();
+  </script>
+</body>
+</html>
